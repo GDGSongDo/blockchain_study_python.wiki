@@ -16,11 +16,10 @@
 | **Fig.** - [[원본출처]](https://goo.gl/64HHVa): 메인화면 - 목차 |
 
 
+<br><br><br>
+# 원리부터 파악하는 비트코인
 
-<br><br>
 ## 목차
-
-> [[Home]](https://github.com/GDGSongDo/blockchain_study_python/wiki/0_home.md) 으로 동일하게 복사 되었음.
 
 - [시작하는글](https://github.com/GDGSongDo/blockchain_study_python/wiki/1_시작하는글.md)
 - [비트코인에 대한 얘기](https://github.com/GDGSongDo/blockchain_study_python/wiki/2_비트코인에대한얘기.md)
@@ -30,3 +29,7 @@
 - [블록체인, 채굴의 시작](https://github.com/GDGSongDo/blockchain_study_python/wiki/6_블록체인.md)
 - [블록의 전파](https://github.com/GDGSongDo/blockchain_study_python/wiki/7_블록전파.md)
 - [더 생각해볼것들](https://github.com/GDGSongDo/blockchain_study_python/wiki/8_마무리.md)
+
+###
+
+[Typora](https://typora.io/)를 사용해 작성되었음.
